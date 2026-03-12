@@ -1,0 +1,6 @@
+[Unit]
+Description=Keep Bluetooth speakers active
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/keep-speakers-active
